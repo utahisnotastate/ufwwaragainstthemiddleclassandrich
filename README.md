@@ -11,12 +11,13 @@
 | **1** Energy & Resonance | Tesla Vedic, ZP-GPU, Psychotronic, Einstein–Rosen | Live |
 | **2** Imaging & Diffusion | HPP EIT, Bio-Alchemist DOT, Cornucopia MVES, Regenesis | Live |
 | **3** Crystal & Entropy | Mnemonic BVD, Event Horizon SR/TRNG, CDI HMM, Black Box Takens | Live |
-| **4–5** Mechatronics / Command | Spinny, Torque, Monolith, Oculus, War Room, … | Scaffolded |
+| **4** Mechatronics | Spinny Gimbal, Hyper Torque, Victory Monolith | Live |
+| **5** Command Suite | Oculus, War Room, Sophie, Taxonomies, … | Scaffolded |
 
 ```bash
 cd ufw-apex-golden-master
 py -3 -m pip install -r requirements.txt
-py -3 python_rv_core/domain1_energy_resonance.py --tier basic
+py -3 python_rv_core/domain4_mechatronics.py --tier basic
 py -3 -m pytest tests/ -q
 ```
 

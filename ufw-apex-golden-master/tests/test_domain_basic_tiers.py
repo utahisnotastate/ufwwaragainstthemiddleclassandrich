@@ -31,3 +31,7 @@ def test_domain2_basic_cli():
 
 def test_domain3_basic_cli():
     _run_basic("domain3_crystal_entropy.py")
+
+
+def test_domain4_basic_cli():
+    _run_basic("domain4_mechatronics.py")

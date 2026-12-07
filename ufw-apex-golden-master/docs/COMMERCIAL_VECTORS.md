@@ -1,4 +1,4 @@
-# Commercial Vectors (Batches 1–3)
+# Commercial Vectors (Batches 1–4)
 
 Open-source hardware SKUs grounded in Apex Domain BOMs. Figures are planning estimates only.
 
@@ -31,6 +31,16 @@ Open-source hardware SKUs grounded in Apex Domain BOMs. Figures are planning est
 |-----|----------------|------|
 | QuartzKey-23 stick | ~$8.20 | $69 |
 | QuartzLab-23 Pro base | ~$16.80 | $149 |
+
+## MonoTorq-23 (Domain 4)
+
+**Stack:** DRV8871 + AS5600 + INA226 on a 38 mm circular PCB behind a 37GB-520 gearmotor, snapping into the bottom bay of the Victory Monolith Faraday tower (gimbal servos optional).
+
+| Metric | Estimate |
+|--------|----------|
+| PCBA + motor BOM @ 100 | ~$18.50 |
+| MSRP | $99–$129 |
+| Digital upsell | $29 OpenSCAD Monolith + cycloidal STL/STEP pack |
 
 ## Licensing
 

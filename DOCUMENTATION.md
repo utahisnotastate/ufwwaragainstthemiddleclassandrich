@@ -10,6 +10,7 @@
 | Domain 1 BOM | [DOMAIN1_BOM_WIRING.md](ufw-apex-golden-master/docs/DOMAIN1_BOM_WIRING.md) |
 | Domain 2 BOM | [DOMAIN2_BOM_WIRING.md](ufw-apex-golden-master/docs/DOMAIN2_BOM_WIRING.md) |
 | Domain 3 BOM | [DOMAIN3_BOM_WIRING.md](ufw-apex-golden-master/docs/DOMAIN3_BOM_WIRING.md) |
+| Domain 4 BOM | [DOMAIN4_BOM_WIRING.md](ufw-apex-golden-master/docs/DOMAIN4_BOM_WIRING.md) |
 
 ---
 
