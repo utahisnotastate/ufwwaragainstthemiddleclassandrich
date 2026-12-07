@@ -11,6 +11,8 @@
 | Domain 2 BOM | [DOMAIN2_BOM_WIRING.md](ufw-apex-golden-master/docs/DOMAIN2_BOM_WIRING.md) |
 | Domain 3 BOM | [DOMAIN3_BOM_WIRING.md](ufw-apex-golden-master/docs/DOMAIN3_BOM_WIRING.md) |
 | Domain 4 BOM | [DOMAIN4_BOM_WIRING.md](ufw-apex-golden-master/docs/DOMAIN4_BOM_WIRING.md) |
+| Domain 5 BOM | [DOMAIN5_BOM_WIRING.md](ufw-apex-golden-master/docs/DOMAIN5_BOM_WIRING.md) |
+| War Room | [ufw_war_room_dashboard.py](ufw-apex-golden-master/python_rv_core/ufw_war_room_dashboard.py) |
 
 ---
 

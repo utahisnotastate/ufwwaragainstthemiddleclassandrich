@@ -12,13 +12,14 @@
 | **2** Imaging & Diffusion | HPP EIT, Bio-Alchemist DOT, Cornucopia MVES, Regenesis | Live |
 | **3** Crystal & Entropy | Mnemonic BVD, Event Horizon SR/TRNG, CDI HMM, Black Box Takens | Live |
 | **4** Mechatronics | Spinny Gimbal, Hyper Torque, Victory Monolith | Live |
-| **5** Command Suite | Oculus, War Room, Sophie, Taxonomies, … | Scaffolded |
+| **5** Command Suite | Oculus, Mesh, Panopticon, Sophie, FOIA, Empathy | Live (24/24) |
 
 ```bash
 cd ufw-apex-golden-master
 py -3 -m pip install -r requirements.txt
-py -3 python_rv_core/domain4_mechatronics.py --tier basic
+py -3 python_rv_core/domain5_command_suite.py --tier basic
 py -3 -m pytest tests/ -q
+# optional War Room: py -3 -m uvicorn python_rv_core.ufw_war_room_dashboard:app --host 127.0.0.1 --port 8023
 ```
 
 Matrix · BOM · commercial: [ufw-apex-golden-master/README.md](ufw-apex-golden-master/README.md)

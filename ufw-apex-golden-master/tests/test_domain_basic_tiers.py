@@ -35,3 +35,7 @@ def test_domain3_basic_cli():
 
 def test_domain4_basic_cli():
     _run_basic("domain4_mechatronics.py")
+
+
+def test_domain5_basic_cli():
+    _run_basic("domain5_command_suite.py")

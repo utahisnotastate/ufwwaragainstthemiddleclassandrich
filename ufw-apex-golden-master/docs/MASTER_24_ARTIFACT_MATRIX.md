@@ -37,4 +37,4 @@ World-A mapping of every UFW archive directory into Basic → Intermediate → A
 | B2 Domain 2 | **Implemented** — firmware + Python + tests |
 | B3 Domain 3 | **Implemented** — RP2350 firmware + Python + tests |
 | B4 Domain 4 | **Implemented** — CoreS3 gimbal/torque firmware + OpenSCAD + Python |
-| B5 Domain 5 | Scaffolded stubs |
+| B5 Domain 5 | **Implemented** — ESP-NOW mesh + command suite + War Room FastAPI |
