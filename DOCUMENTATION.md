@@ -1,8 +1,21 @@
 # UFW Repository Documentation
 
-Documentation is **split by language**. Each language has its own folder with **no mixed-language pages**.
+## Apex Golden Master (physics engines)
 
-## Choose your language
+**[ufw-apex-golden-master/README.md](ufw-apex-golden-master/README.md)** — Domains 1–3 Basic/Intermediate/Advanced builds, firmware, BOM, commercial vectors.
+
+| Doc | Link |
+|-----|------|
+| 24-Artifact Matrix | [MASTER_24_ARTIFACT_MATRIX.md](ufw-apex-golden-master/docs/MASTER_24_ARTIFACT_MATRIX.md) |
+| Domain 1 BOM | [DOMAIN1_BOM_WIRING.md](ufw-apex-golden-master/docs/DOMAIN1_BOM_WIRING.md) |
+| Domain 2 BOM | [DOMAIN2_BOM_WIRING.md](ufw-apex-golden-master/docs/DOMAIN2_BOM_WIRING.md) |
+| Domain 3 BOM | [DOMAIN3_BOM_WIRING.md](ufw-apex-golden-master/docs/DOMAIN3_BOM_WIRING.md) |
+
+---
+
+## M5-Utah docs (by language)
+
+Documentation is **split by language**. Each language has its own folder with **no mixed-language pages**.
 
 **[M5-Utah/docs/README.md](M5-Utah/docs/README.md)** — language picker (English, Estonian, Finnish, Russian, Chinese, Japanese)
 

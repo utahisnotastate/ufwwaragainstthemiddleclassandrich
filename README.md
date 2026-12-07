@@ -2,9 +2,31 @@
 
 ---
 
-## M5-Utah Flux Deployment (World-A)
+## UFW Apex Golden Master (World-A Physics Stack)
 
-**[M5-Utah/](M5-Utah/)** is the solder-free, plug-and-play layer for six UFW artifacts on M5Stack hardware.
+**[ufw-apex-golden-master/](ufw-apex-golden-master/)** is the Batch 1–3 full-stack reengineering layer: every artifact maps to **Basic** (NumPy/SciPy solvers), **Intermediate** (single-MCU bench), and **Advanced** (mixed-signal / multi-node) tiers.
+
+| Domain | Artifacts | Status |
+|--------|-----------|--------|
+| **1** Energy & Resonance | Tesla Vedic, ZP-GPU, Psychotronic, Einstein–Rosen | Live |
+| **2** Imaging & Diffusion | HPP EIT, Bio-Alchemist DOT, Cornucopia MVES, Regenesis | Live |
+| **3** Crystal & Entropy | Mnemonic BVD, Event Horizon SR/TRNG, CDI HMM, Black Box Takens | Live |
+| **4–5** Mechatronics / Command | Spinny, Torque, Monolith, Oculus, War Room, … | Scaffolded |
+
+```bash
+cd ufw-apex-golden-master
+py -3 -m pip install -r requirements.txt
+py -3 python_rv_core/domain1_energy_resonance.py --tier basic
+py -3 -m pytest tests/ -q
+```
+
+Matrix · BOM · commercial: [ufw-apex-golden-master/README.md](ufw-apex-golden-master/README.md)
+
+---
+
+## M5-Utah Flux Deployment (Plug-and-Play Modes)
+
+**[M5-Utah/](M5-Utah/)** is the solder-free Flux layer for six UFW artifacts on M5Stack hardware (complementary to Apex Domain firmware).
 
 1. Flash the Lazarus Kernel once (`run_omni_flash.py`)
 2. Inject any artifact manifest (`run_studio.py`)
